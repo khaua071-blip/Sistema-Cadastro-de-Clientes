@@ -1,0 +1,3 @@
+{"IdCliente":0,"Documento":"5555555555","Nome":"Maria Eduarda","Email":"maria@gmail.com","Telefone":"8231839298319827","Sexo":"FEMININO","UF":"SP"},
+{"IdCliente":0,"Documento":"99999999999888888","Nome":"Gisele Ferreira ","Email":"giseele@gmail.com","Telefone":"7777777777","Sexo":"FEMININO","UF":"AC"},
+{"IdCliente":0,"Documento":"12313131","Nome":"KHAUA FERREIRA DA SILVA","Email":"1231312312","Telefone":"666666666","Sexo":"MASCULINO","UF":"SP"},
